@@ -1,0 +1,37 @@
+{
+  "_opis": "null = regula wylaczona. Wartosci do ustawienia: odpal 'python filtr.py analiza zrzuty' i zobacz liczby.",
+
+  "temat": {
+    "min_zdjec": 1,
+    "max_zdjec": null,
+    "slowa_zakazane_w_tytule": [],
+    "slowa_wymagane_w_tytule": [],
+    "tagi_wymagane_jeden_z": [],
+    "tagi_wymagane_wszystkie": [],
+    "tagi_zakazane": []
+  },
+
+  "zdjecia": {
+    "_opis": "Reguly dla zdjec wrzuconych w temacie (pobranych w pelnej rozdzielczosci).",
+    "min_szerokosc": 300,
+    "min_wysokosc": 300,
+    "min_proporcje": null,
+    "max_proporcje": null,
+    "min_kb": null,
+    "min_jasnosc": null,
+    "max_jasnosc": null,
+    "min_kontrast": 10,
+    "max_dominujacy_kolor": 0.9,
+    "min_szczegolowosc": null,
+    "min_dobrych_zdjec": 1,
+    "odrzuc_duplikaty": true,
+    "prog_duplikatu": 5
+  },
+
+  "zrzut": {
+    "_opis": "Reguly dla samego zrzutu ekranu - lapia puste/niezaladowane ekrany.",
+    "min_kb": null,
+    "max_dominujacy_kolor": 0.995,
+    "min_kontrast": 3
+  }
+}
