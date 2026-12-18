@@ -119,3 +119,7 @@ Otwórz w Discordzie taki temat ze zdjęciem (Discord uruchomiony jak w kroku 1)
 python scraper.py diagnoza
 ```
 Wynik zapisze się też do `diagnoza.txt` – prześlij go, żeby można było poprawić wykrywanie.
+
+## Licencja
+
+MIT – zobacz plik [LICENSE](LICENSE).
